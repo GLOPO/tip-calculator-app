@@ -1,0 +1,161 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(172, 67%, 45%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+}
+
+.body {
+  background-color: hsl(0, 100%, 100%);
+  width: fit-content;
+  gap: 2.5rem;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 20px;
+  margin-top: 3rem;
+}
+@media (min-width: 230px) and (max-width: 500px) {
+  .body {
+    display: flex;
+    flex-direction: column;
+  }
+  body {
+    padding: 0 4rem;
+  }
+}
+
+/* form  */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 1em;
+  color: hsl(183, 100%, 15%);
+}
+
+#bill {
+  display: flex;
+  flex-direction: column;
+  gap: .4em;
+}
+
+#bill div {
+  display: flex;
+  background-color: hsl(189, 47%, 97%);
+  padding: 10px;
+  border-radius: 10px;
+  gap: .5em;
+}
+#num {
+  display: flex;
+  flex-direction: column;
+  gap: .4em;
+}
+
+#num div {
+  display: flex;
+  background-color: hsl(189, 47%, 97%);
+  padding: 10px;
+  border-radius: 10px;
+  gap: .5em;
+}
+
+input {
+  outline: none;
+  border: none;
+  text-align: end;
+  background-color: transparent;
+  font-size: 24px;
+}
+
+#tip {
+  display: flex;
+  flex-direction: column;
+  gap: .4em;
+}
+
+#tip div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: .8em;
+  column-gap: .8em;
+}
+
+.btn {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  font-size: .9rem;
+  font-weight: bolder;
+  padding: .4rem;
+  border-radius: .2rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:last-of-type {
+  background-color: hsl(189, 47%, 97%);
+  color: hsl(186, 14%, 43%);
+}
+
+.result {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  display: flex;flex-direction: column;
+  padding: 2rem 1.5rem;
+  padding-bottom: 1.5rem;
+  border-radius: 1rem;
+  justify-content: space-between;
+}
+
+#reset {
+  background-color: hsl(184, 14%, 56%);
+  color: hsl(183, 100%, 15%);
+  text-align: center;
+  padding: .4rem 0;
+  border-radius: .5rem;
+  cursor: pointer;
+}
+#reset button {
+  font-weight: bold;
+  text-transform: uppercase;
+  background-color: transparent;
+  border: none;
+}
+#display {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.amount {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.amount p {
+  font-size: 1rem;
+}
+.amount span {
+  font-size: .8rem;
+  color: hsl(184, 14%, 56%);
+  font-weight: 400;
+}
+.amount div:nth-of-type(2) {
+  display: flex;
+  gap: .2rem;
+  align-items: center;
+}
+.amount div:nth-of-type(2) p {
+  font-size: 2.5rem;
+  color: hsl(172, 67%, 45%);
+  font-weight: bolder;
+}

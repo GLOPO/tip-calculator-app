@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/IMG-20250208-WA0051.jpg"
+    />
+    <link rel="stylesheet" href="./style.css" />
+
+    <title>Tip calculator app | techglory.swe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+      .space-mono-regular {
+        font-family: "Space Mono", monospace;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      .space-mono-bold {
+        font-family: "Space Mono", monospace;
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      .space-mono-regular-italic {
+        font-family: "Space Mono", monospace;
+        font-weight: 400;
+        font-style: italic;
+      }
+
+      .space-mono-bold-italic {
+        font-family: "Space Mono", monospace;
+        font-weight: 700;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <img src="./images/logo.svg" alt="logo" id="" />
+    </div>
+
+    <section class="body">
+      <!-- calculator  -->
+      <form>
+        <!-- bill  -->
+        <div id="bill">
+          <label for="amount">Bill</label>
+          <div>
+            <img src="./images/icon-dollar.svg" alt="" />
+            <input type="text" id="amount" placeholder="0" />
+          </div>
+        </div>
+
+        <!-- percentage  -->
+        <div id="tip">
+          <p>Select Tip %</p>
+          <div>
+            <p class="btn">5%</p>
+            <p class="btn">10%</p>
+            <p class="btn">15%</p>
+            <p class="btn">25%</p>
+            <p class="btn">50%</p>
+            <p class="btn">Custom</p>
+          </div>
+        </div>
+
+        <!-- numer or people  -->
+        <div id="num">
+          <label for="number">Number of People</label>
+          <div>
+            <img src="./images/icon-person.svg" alt="" />
+            <input type="text" id="number" placeholder="0" />
+          </div>
+        </div>
+      </form>
+
+      <!-- result  -->
+      <div class="result">
+        <div id="display">
+          <!-- tip amount  -->
+          <div class="amount">
+            <div>
+              <p>Tip Amount</p>
+              <span>/ person</span>
+            </div>
+
+            <div>
+              <img src="./images/icon-dollar.svg" alt="" />
+              <p id="tipAmount">0.00</p>
+            </div>
+          </div>
+
+          <!-- total  -->
+          <div class="amount">
+            <div>
+              <p>Total</p>
+              <span>/ person</span>
+            </div>
+
+            <div>
+              <img src="./images/icon-dollar.svg" alt="" />
+              <p id="total">0.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="reset">
+          <button >Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="https://techglory-swe.vercel.app">techglory.swe</a>.
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
